@@ -1,0 +1,13 @@
+# Local copies of upstream sources/data, public weights and repeat runs.
+/upstream/
+/models/
+/runs/
+/tmp/
+/.cache/
+/.venv/
+/.pytest_cache/
+/.ruff_cache/
+.env
+__pycache__/
+*.pyc
+.DS_Store

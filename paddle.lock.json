@@ -1,0 +1,26 @@
+{
+  "models/PP-OCRv5_mobile_det/inference.json": {
+    "revision": "0d63e78e2b680928f6b1747d76a08db6e645efb7",
+    "sha256": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c"
+  },
+  "models/PP-OCRv5_mobile_det/inference.pdiparams": {
+    "revision": "0d63e78e2b680928f6b1747d76a08db6e645efb7",
+    "sha256": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b"
+  },
+  "models/PP-OCRv5_mobile_det/inference.yml": {
+    "revision": "0d63e78e2b680928f6b1747d76a08db6e645efb7",
+    "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+  },
+  "models/en_PP-OCRv5_mobile_rec/inference.json": {
+    "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+    "sha256": "fd1b6ec722ea841a72d3ba43e527df1d1066d5d7808e0503ee3eec7265188753"
+  },
+  "models/en_PP-OCRv5_mobile_rec/inference.pdiparams": {
+    "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+    "sha256": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b"
+  },
+  "models/en_PP-OCRv5_mobile_rec/inference.yml": {
+    "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+    "sha256": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067"
+  }
+}

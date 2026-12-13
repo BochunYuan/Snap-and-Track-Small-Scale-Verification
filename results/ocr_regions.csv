@@ -1,0 +1,436 @@
+﻿receipt,region,field,reference,native,native_exact,half,half_exact
+02d3846d84c6,12,item,ButteryCroissant,ButteryCroissant Cash,0,ButteryCroissant Cash,0
+02d3846d84c6,14,price,7.00,7.00,1,,0
+02d3846d84c6,21,total,7.00,7.00,1,,0
+03dad64f6e3b,15,item,CBALLBASKET,C BALL BASKET,1,,0
+03dad64f6e3b,16,item,REUBEN,REUBEN,1,,0
+03dad64f6e3b,17,item,POTATOSALAD,POTATO SALAC,0,,0
+03dad64f6e3b,18,price,3.67,3.67,1,,0
+03dad64f6e3b,19,price,1.84,,0,,0
+03dad64f6e3b,20,price,13.95,,0,,0
+03dad64f6e3b,21,price,9.95,9.95,1,,0
+03dad64f6e3b,30,total,31.34,31.34,1,,0
+03feb3b283bb,16,item,OJINOH2,OJINOH 2,1,OJINOH 2,1
+03feb3b283bb,17,item,JAEYUKE2,JAEYUKE 2,1,JAEYUKE 2,1
+03feb3b283bb,18,item,RAMYEON,RAMYEON,1,RAMYEON,1
+03feb3b283bb,19,item,LETTUCE,LETTUCE,1,LETTUCE,1
+03feb3b283bb,21,price,$35.00,$35.00,1,,0
+03feb3b283bb,22,price,$40.00,$40.00,1,$40.,0
+03feb3b283bb,23,price,$$13.00,$13.00,1,$13. 00,1
+03feb3b283bb,24,price,$7.00,$7.00,1,$7.00,1
+03feb3b283bb,25,total,$95.00,$95.00,1,$95 00,0
+03feb3b283bb,26,total,$95.00,$95.00,1,$95.00,1
+04dcffe480d8,7,item,TOMATOES,TOMATOES,1,TOMATOES,1
+04dcffe480d8,8,item,TOMATOES,TOMATOES,1,TOMATOES,1
+04dcffe480d8,9,item,GVSTEWTOM,GV STEW TOM,1,GV STEW TOM,1
+04dcffe480d8,10,item,GVSTEWTOM,GV STEW TOM,1,TOM STEW,0
+04dcffe480d8,11,item,GVTOMSAUCE,GV TOM SAUCE,1,TOM SAUCE,0
+04dcffe480d8,12,item,GVTOMSAUCE,GV TOM SAUCE,1,TOM SAUCE,0
+04dcffe480d8,13,item,GVTOMPASTE,GV TOM PASTE,1,TOM PASTE,0
+04dcffe480d8,14,item,GVTOMPASTE,GV TOM PASTE,1,TOM PASTE,0
+04dcffe480d8,15,item,GVTOMSAUCE,GV TOM SAUCE B,0,TOM SAUCE,0
+04dcffe480d8,16,item,GVPEANUTS,GV PEANUTS,1,PEANUTS,0
+04dcffe480d8,17,item,GVPNTBUTTR,GV PNT BUTTR,1,GV PNT BUTTR,1
+04dcffe480d8,18,item,GVCOLM,GV COLM,1,GV COLM,1
+04dcffe480d8,19,item,SOYSAUCE,SOY SAUCE,1,SOY SAUCE,1
+04dcffe480d8,20,item,GVBRNSUGAR,GV BRN SUGAR,1,GV BRN SUGAR,1
+04dcffe480d8,21,item,GVOATMEAL,GV OATMEAL,1,GV OATMEAL,1
+04dcffe480d8,22,item,GVOATMEAL,GV OATMEAL,1,GI OATMEAL,0
+04dcffe480d8,23,item,GVSALTINMG,GV SALTIN MG,1,GL SALTIN MG,0
+04dcffe480d8,24,item,GVSALTINMG,GV SALTIN MG,1,SALTIN GV,0
+04dcffe480d8,25,item,GVSALTINMG,GV SALTIN MG,1,GV SALTIN MG,1
+04dcffe480d8,26,item,CILANTRO,CILANTRO,1,CILANTRO,1
+04dcffe480d8,27,item,CILANTRO,CILANTRO,1,CILANTRO,1
+04dcffe480d8,29,item,CILANTRO,CILANTRO,1,CILANTRO,1
+04dcffe480d8,30,item,ITALPARSLEY,ITAL PARSLEY,1,ITAL PARSLEY,1
+04dcffe480d8,33,item,GARLIC,GARLIC,1,GARLIC,1
+04dcffe480d8,36,item,YLWONION,ONION,0,ONION,0
+04dcffe480d8,37,item,BAREFOOT,BARFOT,0,BAREFOOT,1
+04dcffe480d8,38,item,5LBGRDBFCK,5LB GRD BFCK,1,5LB GRD BFCK,1
+04dcffe480d8,88,price,1.68,,0,1.68,1
+04dcffe480d8,89,price,1.68,1.68,1,,0
+04dcffe480d8,90,price,0.68,0.68,1,0.68,1
+04dcffe480d8,91,price,0.68,.68 0,0,0.68,1
+04dcffe480d8,92,price,0.66,66,0,0.66,1
+04dcffe480d8,93,price,0.66,66,0,0.66,1
+04dcffe480d8,94,price,0.44,44,0,0.44,1
+04dcffe480d8,95,price,0.44,44,0,0.44,1
+04dcffe480d8,96,price,0.66,66,0,0.66,1
+04dcffe480d8,97,price,2.98,98,0,2.98,1
+04dcffe480d8,98,price,3.98,,0,3.98,1
+04dcffe480d8,99,price,3.18,3.18,1,3.18,1
+04dcffe480d8,100,price,1.88,1.88,1,1.88,1
+04dcffe480d8,101,price,1.50,1.50,1,1.50,1
+04dcffe480d8,102,price,2.48,2 48,0,2 48,0
+04dcffe480d8,104,price,1.78,1.18 haa,0,1.18,0
+04dcffe480d8,105,price,1.78,1.78,1,1.78,1
+04dcffe480d8,106,price,1.78,,0,1.78,1
+04dcffe480d8,107,price,0.98,0.98,1,0.98,1
+04dcffe480d8,108,price,0.98,0.98,1,0.98,1
+04dcffe480d8,109,price,0.98-,0.98-N,0,0.98-N,0
+04dcffe480d8,110,price,0.94,0.94,1,0.94,1
+04dcffe480d8,111,price,1.36,1.36,1,1.36,1
+04dcffe480d8,112,price,0.68,0.68,1,0.68,1
+04dcffe480d8,113,price,1.50,1 50,0,1.50,1
+04dcffe480d8,114,price,2.78,,0,78 2,0
+04dcffe480d8,115,price,5.97,,0,5.97,1
+04dcffe480d8,116,price,14.95,14.95,1,14.95,1
+04dcffe480d8,119,total,60.33,60.33,1,60.33,1
+063b859e59e5,10,item,ICEDTEA,ICED TEA,1,JCED PEA,0
+063b859e59e5,11,item,SPECIAL4,SPECIAL 4,1,SPECIA A,0
+063b859e59e5,12,item,DESSERTSPECIAL,DESSERT SPECIAL,1,DESSERY SPECIAL,0
+063b859e59e5,13,item,DECAFFINATEDCOFFEE,DECAFFINATED COFFEE,1,DECAFF INATIED COFFEE,0
+063b859e59e5,15,item,VEGPASTA,VEG PASTA,1,VEG PASTA,1
+063b859e59e5,16,price,2.50,2.50,1,2.50,1
+063b859e59e5,17,price,14.00,14.00,1,,0
+063b859e59e5,18,price,6.00,6.00,1,6.00,1
+063b859e59e5,19,price,6.00,6.00,1,6.00,1
+063b859e59e5,20,price,12.00,12.00,1,12.00,1
+063b859e59e5,26,total,43.74,43.74,1,43.74,1
+063b859e59e5,28,total,43.74,43.74,1,43.74,1
+08c03f882833,4,total,201.16,201.16,1,201.16,1
+08c03f882833,7,price,13.00,13.00,1,13.00,1
+08c03f882833,8,price,13.00,13.00,1,,0
+08c03f882833,9,price,13.00,13.00,1,,0
+08c03f882833,10,price,14.00,14.00,1,,0
+08c03f882833,11,price,74.00,74.00,1,,0
+08c03f882833,12,price,5.00,5.00,1,,0
+08c03f882833,13,price,6.00,6.00,1,,0
+08c03f882833,14,price,8.00,8.00,1,,0
+08c03f882833,15,price,16.00,16.00,1,5,0
+08c03f882833,16,price,8.00,8.00,1,,0
+08c03f882833,17,price,18.00,18.00,1,18.00,1
+08c03f882833,23,item,GLBesieged,GL Besieged,1,GL Besteged,0
+08c03f882833,25,item,GLBesieged,GL Besieged,1,DL Besleged,0
+08c03f882833,27,item,GLBesieged,GL Besieged,1,GL. Besleged,0
+08c03f882833,29,item,Saltpig,Salt Pig,1,,0
+08c03f882833,31,item,Ribeye,Ribeye,1,,0
+08c03f882833,33,item,ButterNoodles,Butter Noodles,1,Butter Noodles,1
+08c03f882833,35,item,FriedBrussels,Fried Brussels,1,Fried Brussels,1
+08c03f882833,37,item,Poutine,Poutine,1,Pout Ine,1
+08c03f882833,39,item,Tartare,Tartare,1,Tartare,1
+08c03f882833,41,item,FriedPigEars,Fried Pig Ears,1,Frled Pig Ears,0
+08c03f882833,43,item,BoneMarrow,Bone Marrow,1,fone Karrow,0
+0bb16383a555,9,item,Combo#2SuperSonic-Med,> SS,0,,0
+0bb16383a555,10,item,>SSChzbgrWorks,Chzbgr >,0,,0
+0bb16383a555,11,item,>FrenchFriesMed,Works French Fries,0,,0
+0bb16383a555,12,item,SHAKEStrawbCheesecakeM,Med edium,0,edium,0
+0bb16383a555,13,item,edium,,0,,0
+0bb16383a555,14,item,OnionRingsMed,Onion Rings Med,1,Onion Rings Med,1
+0bb16383a555,15,price,7.49,7.49,1,7.49,1
+0bb16383a555,16,price,1.80,1.80,1,1.80,1
+0bb16383a555,17,price,2.69,2.69,1,2.69,1
+0bb16383a555,20,total,12.82,12.82,1,12.82,1
+0bb16383a555,22,total,12.82,12.82,1,12.82,1
+0c16726f100a,11,item,ChickenFajita,Chicken Fajita,1,Chicken Fajita,1
+0c16726f100a,12,price,7.81,7.81,1,7.81,1
+0c16726f100a,13,item,SingleChicken,Single Chicken,1,Single Chtcken,0
+0c16726f100a,20,price,5.52,5.52,1,5.52,1
+0c16726f100a,23,total,14.50,14.50,1,14.50,1
+0d4df81cf993,15,item,Samosa,Samosa,1,Samosa,1
+0d4df81cf993,16,item,ChickenTikka,Chicken Tikka,1,Chicken Tikka,1
+0d4df81cf993,17,item,ShrimpCoconut,Shrimp Coconut,1,Shrimp Coconut,1
+0d4df81cf993,18,item,VegetableMakhanwala,Vegetable Makhanwala,1,Vegetable Makhanwala,1
+0d4df81cf993,19,item,GarlicNaan,Garlic Naan,1,Garlic Naan,1
+0d4df81cf993,20,price,EC$16.00,ECS16.00,0,EC$16.00,1
+0d4df81cf993,21,price,EC$28.00,EC$28.00,1,EC$28.00,1
+0d4df81cf993,22,price,EC$50.00,EC$50.00,1,EC$50.00,1
+0d4df81cf993,23,price,EC$28.00,EC$28.00,1,ECS28.00,0
+0d4df81cf993,24,price,EC$10.00,EC$10.00,1,EC$10.00,1
+0d4df81cf993,36,total,EC$161.04,EC$161.04,1,ECS161.04,0
+0d8432785e0d,9,item,BLOOD,BLOOD,1,BLOOD,1
+0d8432785e0d,10,item,BLOOD,BLOOD,1,BLOOD,1
+0d8432785e0d,11,item,BLOOD,BLOOD,1,BLOOD,1
+0d8432785e0d,12,item,STFRMACCHS,STFR MAC CHS,1,STFR MAC CHS,1
+0d8432785e0d,13,item,BLOOD,BLOOD,1,BLOOD,1
+0d8432785e0d,14,item,BLOOD,BLOOD,1,BLOOD,1
+0d8432785e0d,26,item,1.97,1.97,1,1.97,1
+0d8432785e0d,27,item,1.97,1.97,1,1.97,1
+0d8432785e0d,28,item,1.97,1.97,1,1.97,1
+0d8432785e0d,29,item,1.96,1.96,1,1.96,1
+0d8432785e0d,30,item,1.97,1.97,1,1.97,1
+0d8432785e0d,31,item,1.97,1.97,1,1.97,1
+0d8432785e0d,34,total,12.64,12.64,1,12.64,1
+0f510b11b95f,3,item,M&MNUITSSTGEORGE,M&MNUITSSTGEORGE,1,MAMNUITSSTBEORGE,0
+0f510b11b95f,4,price,138.00,138.00,1,138.00,1
+0f510b11b95f,7,item,CREMEBRULEE,CREME BRULEE,1,CREME BRULEE,1
+0f510b11b95f,8,price,15.00,15.00,1,15.00,1
+0f510b11b95f,10,item,MILLEFEUILLECAR,MILLEFEUILLE CAR,1,MILLEFEUTLLE CAR,0
+0f510b11b95f,11,price,15.00,15.00,1,15.00,1
+0f510b11b95f,13,item,BREAD,BREAD,1,BREAD,1
+0f510b11b95f,14,price,0.00,0.00,1,0.00,1
+0f510b11b95f,16,item,DUCK,DUCK,1,1.DUCK,0
+0f510b11b95f,17,price,40.00,40.00,1,40.00,1
+0f510b11b95f,19,item,VEAL,VEAL,1,VEAL.,1
+0f510b11b95f,20,price,50.00,50.00,1,50.00,1
+0f510b11b95f,22,item,PATANEGRA60g,PATA NEGRA 60g,1,PATA NEGRA 60g,1
+0f510b11b95f,23,price,45.00,45.00,1,45.00,1
+0f510b11b95f,26,price,64.00,64.00,1,64.00,1
+0f510b11b95f,36,item,OYSTERS,OYSTERS,1,2OYSTERS,0
+11b7dbf6c3cb,4,total,$9.00,$9.00,1,$9.00,1
+11b7dbf6c3cb,5,total,$9.00,$9.00,1,$9.00,1
+11b7dbf6c3cb,12,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,13,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,14,price,1.00N,1.00N,1,1. OON,0
+11b7dbf6c3cb,15,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,16,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,17,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,18,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,19,price,1.00N,1.OON,0,1.00N,1
+11b7dbf6c3cb,20,price,1.00N,1.00N,1,1.00N,1
+11b7dbf6c3cb,39,item,CHUNKLIGHTTUNA,CHUNK LIGHT TUNA,1,CHUNK LIGHT TUNA,1
+11b7dbf6c3cb,40,item,CANNEDTURKEY,CANNED TURKEY,1,CANNED TURKEY,1
+11b7dbf6c3cb,41,item,CHUNKCHICKEN,CHUNK CHICKEN,1,CHUNK CHICKEN,1
+11b7dbf6c3cb,42,item,GREENTEA80CT,GREEN TEA SOCT,0,GREEN TEA 8OCT,0
+11b7dbf6c3cb,43,item,SWEETPOTATOCHIPS,SWEET POTATO CHIPS,1,SWEET POTATO CHIPS,1
+11b7dbf6c3cb,44,item,PRETZELS,PRETZELS,1,PRETZELS,1
+11b7dbf6c3cb,45,item,SUNFLOWRSEEDS,SUNFLOWR SEEDS,1,SUNFLOWR SEEDS,1
+11b7dbf6c3cb,46,item,GROUNDCOFFEE,GROUND COFFEE,1,GROUND COFFEE,1
+11b7dbf6c3cb,47,item,SALTEDPEANUTS,SALTED PEANUTS,1,SALTED PEANOTS,0
+1301e1e052ec,7,item,GRANAPADANDGRATT,GRANA PADAND GRATT,1,GRANA PADAND GRATT,1
+1301e1e052ec,12,item,PANNADACUCINA,"PANNA DA CUCINA""",1,"PANINA DA CUCINA""",0
+1301e1e052ec,21,price,2.39,2.39,1,2.39,1
+1301e1e052ec,22,price,5.50,5.50,1,5.50,1
+1301e1e052ec,23,price,1.89,1.89,1,"1,89",0
+1301e1e052ec,24,price,1.49,1.49,1,1.49,1
+1301e1e052ec,25,price,2.69,2.69,1,2.69,1
+1301e1e052ec,26,price,0.17,0.17,1,0.17,1
+1301e1e052ec,27,price,1.25,1.25,1,1.25,1
+1301e1e052ec,28,price,0.99,0.99,1,0.99,1
+1301e1e052ec,29,price,0.99,0.99,1,0.99,1
+1301e1e052ec,30,total,17.36,17.36*,0,17.36,1
+20e6ad2d3c3f,18,item,COFFEE,COFFEE,1,COFFEE,1
+20e6ad2d3c3f,19,item,THYMESALAD,THYME SALAD,1,THYME SALAD,1
+20e6ad2d3c3f,20,item,ADDSTEAK,ADD STEAK,1,ADD STEAK,1
+20e6ad2d3c3f,21,item,CHICKENPARMIGIANA,CHICKEN PARMIGIAN,0,-OHICXEN PARMTSTI,0
+20e6ad2d3c3f,22,item,BREADPUDDING,BREAD PUDDING,1,BREAD PUDDING,1
+20e6ad2d3c3f,23,item,ALAMODE,ALA MODE,1,ALA MODE,1
+20e6ad2d3c3f,24,item,ChocMousse,Choc Mousse,1,Choc Mousse,1
+20e6ad2d3c3f,25,price,$3.00,$3.00,1,$3.00,1
+20e6ad2d3c3f,26,price,$12.00,$12.00,1,$12.00,1
+20e6ad2d3c3f,27,price,$8.00,$8.00,1,$8.00,1
+20e6ad2d3c3f,28,price,$16.00,$16.00,1,$16.00,1
+20e6ad2d3c3f,29,price,$8.00,$8.00,1,$8.00,1
+20e6ad2d3c3f,30,price,$1.00,$7.00,0,$7:00,0
+20e6ad2d3c3f,31,price,$8.00,$8.00,1,$8.00,1
+20e6ad2d3c3f,40,total,$60.13,$60.13,1,$60.13,1
+20e6ad2d3c3f,41,total,$60.13,$60.13,1,$60.13,1
+21855cb992df,16,item,SpecialstickKulfi,Special stick Kulfi,1,Speoza) stsok xulr:,0
+21855cb992df,17,item,DarkChocolateSingl,Dark Chocolate Singl,1,Darh Chooplate singl,0
+21855cb992df,18,item,eScoop,e Sccop,0,Scoop,0
+21855cb992df,20,item,AmericanNutSr,American Nut Sr,1,Asserloan sut Sr,0
+21855cb992df,21,item,WeffleCone,Waftle Cone,0,Martle Cooe,0
+21855cb992df,22,item,AlmondChocoFudgeS,Almond Choco Fudge s,1,Aleond Choco rodipe s,0
+21855cb992df,23,item,r,r,1,,0
+21855cb992df,24,item,Litohi,,0,,0
+21855cb992df,34,price,40,40,1,,0
+21855cb992df,35,price,95,95,1,,0
+21855cb992df,36,price,71,71,1,,0
+21855cb992df,37,price,85,85,1,,0
+21855cb992df,38,price,72,72,1,,0
+21855cb992df,39,price,63,63,1,,0
+21855cb992df,40,price,83,83,1,,0
+21855cb992df,50,total,573.00,573.00,1,,0
+24b6ac6e277a,12,item,PINTRED,PINT RED,1,PINT RED,1
+24b6ac6e277a,14,item,CHICKENWINGS,CHICKEN WINGS,1,CHICKEN WINGS,1
+24b6ac6e277a,16,item,BUDLIGHT,BUD LIGHT,1,BUD LIGHT,1
+24b6ac6e277a,18,price,6.25,6.25,1,,0
+24b6ac6e277a,20,price,11.25,11.25,1,11,0
+24b6ac6e277a,22,price,4.50,4.50,1,4.50,1
+24b6ac6e277a,30,total,19.52,19.52,1,19.52,1
+24b6ac6e277a,31,total,19.52,19.52,1,19.52,1
+277d175a0b6f,15,item,1/4Chicken,1/4 Chicken,1,,0
+277d175a0b6f,16,item,MediumS,Mediun S,0,,0
+277d175a0b6f,17,item,(2)ReguIarChips,(2)Regular Chips,0,,0
+277d175a0b6f,18,item,1/2Chicken,1/2 Chicken,1,,0
+277d175a0b6f,19,item,PlainM,Plain M,1,,0
+277d175a0b6f,20,item,RegularGarlicBread,Regular Garltc Bread,0,,0
+277d175a0b6f,21,item,RegularChipe,Regular Chipe,1,,0
+277d175a0b6f,22,item,ChurrascoBurger,Churrasco Burger,1,,0
+277d175a0b6f,23,item,Marco&LimeM,Mango & Lime M,0,,0
+277d175a0b6f,24,item,RegularColeslaw,Regular Coleslaw,1,,0
+277d175a0b6f,25,item,RegularCom,Regular Comn,0,,0
+277d175a0b6f,26,item,PlainS,Plain S,1,,0
+277d175a0b6f,28,item,PlainM,Plain M,1,,0
+277d175a0b6f,29,item,CneSide,One Side,0,,0
+277d175a0b6f,30,item,RegularSideSalad,Regular Side Salad,1,,0
+277d175a0b6f,32,item,MediumM,Mediun H,0,,0
+277d175a0b6f,33,item,OneSide,One Side,1,,0
+277d175a0b6f,34,item,RegularSideSalad,Regular Side Salad,1,,0
+277d175a0b6f,35,item,SoierMerlotBtl,Suter Merlot Bt,0,,0
+277d175a0b6f,38,price,7.35,7.35,1,,0
+277d175a0b6f,39,price,10.10,10.10,1,,0
+277d175a0b6f,40,price,10.45,10.45,1,,0
+277d175a0b6f,41,price,8.95,8.95,1,,0
+277d175a0b6f,42,price,8.95,8.95,1,,0
+277d175a0b6f,43,price,14.75,14.75,1,,0
+277d175a0b6f,47,total,60.55,60.55,1,60.55,1
+27a3725a9b88,1,item,*BtDietCoke,*Bt Diet Coke,1,,0
+27a3725a9b88,2,price,£136.50,£136.50,1,£136.50,1
+27a3725a9b88,11,item,*AU79,*AU79,1,,0
+27a3725a9b88,12,item,*PatronXO,*Patron XO,1,,0
+27a3725a9b88,14,item,*BtCiroc,*Bt Ciroo,0,,0
+27a3725a9b88,15,item,*BtHennesseyXO,*St Hennessey X0,0,,0
+27a3725a9b88,17,item,*BtBonbaySapphire,*Bt Bonbay Sapphire,1,,0
+27a3725a9b88,20,item,*MagnunGreyGoose,*Magnun Grey Goose,1,,0
+27a3725a9b88,21,item,*RaspberryBellini,*Raspberry Bellin1,0,,0
+27a3725a9b88,22,item,*MangoBellini,*Mango Bellini,1,,0
+27a3725a9b88,23,item,*SloeGinFizz,*Sloe Gin Fizz,1,,0
+27a3725a9b88,24,item,*Oro,.Oro,1,,0
+27a3725a9b88,26,item,*BtCristal,*8t Cristal,0,,0
+27a3725a9b88,27,item,*BtVeuveCliquot,St Veuve Cliquot,0,,0
+27a3725a9b88,29,item,*BtDonPerignon,*Bt Don Perignon,1,,0
+27a3725a9b88,31,item,*BtJeroboamVeuveCliquot,*8t Jeroboan Veuve Cliquot,0,,0
+27a3725a9b88,32,item,*BtCourvoisierVS,*8t Courvoisier VS,0,Bt Courvo,0
+27a3725a9b88,33,item,*RedBull,*Red Bull,1,,0
+27a3725a9b88,35,item,*BtTonic,*Bt Tonic,1,,0
+27a3725a9b88,37,item,*BtCoke,*Bt Coke,1,,0
+27a3725a9b88,39,item,*BtPatronXO,*Bt Patron XO,1,,0
+27a3725a9b88,40,item,*BtGlenfiddich,*Bt Glenfiddich,1,,0
+27a3725a9b88,41,item,*Sourz,*Sourz,1,,0
+27a3725a9b88,43,item,*DonJulioReposado,*Don Julio Reposado,1,*Don Julso Reposade,0
+27a3725a9b88,45,item,*PatronSilver,*Patron Silver,1,,0
+27a3725a9b88,47,item,*BtJackDaniels,*Bt Jack Daniels,1,,0
+27a3725a9b88,49,item,*Bt42Below,*Bt 42 Below,1,*Bt 42 Below,1
+27a3725a9b88,51,item,*BtHavanaEspecial,*8t Havana Especial,0,Bt Havana Especial,1
+27a3725a9b88,53,item,*Corona,*Corona,1,*Corona,1
+27a3725a9b88,57,total,£5459.10,£5459.10,1,£5459.10,1
+27a3725a9b88,59,price,£100.00,£100.00,1,B,0
+27a3725a9b88,60,price,£8.50,,0,,0
+27a3725a9b88,61,price,£2.80,,0,,0
+27a3725a9b88,62,price,£8.50,£8.50,1,,0
+27a3725a9b88,63,price,£14.95,£14.95,1,,0
+27a3725a9b88,64,price,£8.50,£8.50,1,,0
+27a3725a9b88,65,price,£3.80,£3.80,1,,0
+27a3725a9b88,66,price,£2.80,£2.80,1,,0
+27a3725a9b88,67,price,£130.00,£130.00,1,,0
+27a3725a9b88,68,price,£420.00,£420.00,1,,0
+27a3725a9b88,69,price,£85.00,£85.00,1,,0
+27a3725a9b88,70,price,£1600.00,£1600.00,1,,0
+27a3725a9b88,71,price,£200.00,£200.00,1,,0
+27a3725a9b88,72,price,£8.50,£8.50,1,,0
+27a3725a9b88,73,price,£8.50,£8.50,1,,0
+27a3725a9b88,74,price,£8.50,£8.50,1,,0
+27a3725a9b88,75,price,£25.50,£25.50,1,,0
+27a3725a9b88,76,price,£295.00,£295.00,1,,0
+27a3725a9b88,77,price,£120.00,£120.00,1,,0
+27a3725a9b88,78,price,£360.00,£360.00,1,,0
+27a3725a9b88,79,price,£400.00,£400.00,1,,0
+27a3725a9b88,80,price,£80.00,£80.00,1,C80.00,0
+27a3725a9b88,81,price,£58.00,£58.00,1,,0
+27a3725a9b88,82,price,£33.75,£33.75,1,£33.76,0
+27a3725a9b88,83,price,£63.00,£63.00,1,8,0
+27a3725a9b88,84,price,£110.00,£110.00,1,,0
+27a3725a9b88,85,price,£135.00,£135.00,1,,0
+27a3725a9b88,86,price,£84.00,£84.00,1,£84.00,1
+27a3725a9b88,87,price,£140.00,£140.00,1,£140.00,1
+27a3725a9b88,88,price,£133.00,£133.00,1,,0
+27a3725a9b88,89,price,£160.00,£160.00,1,£160.00,1
+27a3725a9b88,90,price,£180.00,£180.00,1,£180.00,1
+27a3725a9b88,91,price,£160.00,£160.00,1,£160.00,1
+27a3725a9b88,92,price,£175.00,£175.00,1,£175.00,1
+282b358b6b8a,10,total,95.74,95.74,1,95.74,1
+282b358b6b8a,11,total,95.74,95.74,1,95.74,1
+282b358b6b8a,21,item,largestaniolstill,large st aniol still,1,lerge at aniol,0
+282b358b6b8a,22,item,kirinichiban,kirin ichiban,1,Lrin ihben,0
+282b358b6b8a,23,item,prawntempuramaki,prawn tempura maki,1,Iempura mak,0
+282b358b6b8a,24,item,ibencopork,iberico pork,0,,0
+282b358b6b8a,25,item,dynamitespidermaki,dynamite spider maki,1,,0
+282b358b6b8a,30,price,4.75,4.75,1,4.75,1
+282b358b6b8a,31,price,6.00,6.00,1,,0
+282b358b6b8a,32,price,11.20,11.20,1,,0
+282b358b6b8a,33,price,24.80,24.80,1,,0
+282b358b6b8a,34,price,12.90,12.90,1,,0
+282b358b6b8a,35,price,8.80,8.80,1,,0
+282b358b6b8a,36,price,14.80,,0,,0
+2867663705e5,14,item,Lassi,Lassi,1,Lassi,1
+2867663705e5,15,item,+$2.99:Mango,+ $ 2.99 : Mango,1,+ $ 2.99 : Mango,1
+2867663705e5,16,item,Soda,Soda,1,Soda,1
+2867663705e5,17,item,TandooriParaiha,Tandoori Paratha,0,Tandoori Paralha,0
+2867663705e5,18,item,ButterTandooriNaan,Bulter Tandoori Naan,0,Bulter Tandoori Naan,0
+2867663705e5,19,item,ChickenTikkaMasala,Chicken Tikka Masala,1,Chicken Tikka Masala,1
+2867663705e5,22,item,ChickenKarahi,Chicken Karahi,1,Chicken Karahi,1
+2867663705e5,24,item,HaveliMixGrilLPlater(familyStyle),Haveli Mix GrillPlater (family Style),1,Haveli Mix GrilLPlater (family Style),1
+2867663705e5,25,item,ChickenSamosa,Chicken Samosa,1,Chicker'Samosa,0
+2867663705e5,26,item,SodaRefill,Soda Refill,1,Soda Refill,1
+2867663705e5,29,item,Paan,Paan,1,Paan,1
+2867663705e5,30,price,$2.99,$2.99,1,$2.99,1
+2867663705e5,31,price,$1.99,$1.99,1,$1.99,1
+2867663705e5,32,price,$2.99,$2.99,1,$2.99,1
+2867663705e5,33,price,$3.00,$3.00,1,$3.00,1
+2867663705e5,34,price,$19.98,$19.98,1,$19.98,1
+2867663705e5,35,price,$18.99,$18.99,1,$18.99,1
+2867663705e5,36,price,$39.99,$39.99,1,$39.99,1
+2867663705e5,37,price,$4.99,$4.99,1,$4:99,0
+2867663705e5,38,price,$0.99,$0.99,1,$0.99,1
+2867663705e5,39,price,$4.00,$4.00,1,$4.00,1
+2a0b1ae6fe24,18,item,Cheesecake@14.00,Cheesecake @ 14.00,1,Chepsecake 8 14.00,0
+2a0b1ae6fe24,19,item,Macarrons@5.50,Macarrons @ 5.50,1,Macarrome 8 5.50,0
+2a0b1ae6fe24,20,item,CappuccIno,Cappuccino,1,Cacpucc Iino,0
+2a0b1ae6fe24,21,item,HotChocoIate,Hot Chocolate,0,,0
+2a0b1ae6fe24,22,item,AfternoonTea,Afternoon Tea,1,,0
+2a0b1ae6fe24,23,price,28.00,28.00,1,,0
+2a0b1ae6fe24,24,price,11.00,11.00,1,,0
+2a0b1ae6fe24,25,price,5.50,5.50,1,,0
+2a0b1ae6fe24,26,price,5.50,5.50,1,,0
+2a0b1ae6fe24,27,price,5.50,5.50,1,,0
+2a0b1ae6fe24,33,total,￡62.45,£62.45,1,862.45,0
+2a7b41c6008e,11,item,BLUEPLATE,PLATE,0,PLATE,0
+2a7b41c6008e,12,item,CHAILATTE,LATTE,0,LATTE,0
+2a7b41c6008e,13,price,14.00,14.00,1,14.00,1
+2a7b41c6008e,14,price,4.00,4.00,1,4.00,1
+2a7b41c6008e,18,total,19.60,19.60,1,19.60,1
+2a7b41c6008e,28,total,19.60,19.60,1,19.60,1
+2c1e9afc8b90,22,item,TERIYAKI,TERIYAKI,1,TERIYAKI,1
+2c1e9afc8b90,23,item,TERIYAKI,TERIYAKI,1,TERIYAKI,1
+2c1e9afc8b90,24,item,MEATLESSBGR,MEATLESS BGR,1,MEATLESS BGR,1
+2c1e9afc8b90,25,item,$1LGDRINK,$1 LG DRINK,1,$1 LG DRINK,1
+2c1e9afc8b90,26,item,$1LGDRINK,$1 LG DRINK,1,$1 LG DRINK,1
+2c1e9afc8b90,37,price,5.79,5.79,1,5.79,1
+2c1e9afc8b90,38,price,5.79,5.79,1,5.79,1
+2c1e9afc8b90,39,price,1.79,1.79,1,1.79,1
+2c1e9afc8b90,40,price,2.00,2.00,1,2.00,1
+2c1e9afc8b90,41,price,1.00,1.00,1,1.00,1
+2c1e9afc8b90,46,total,13.99,13.99,1,13.99,1
+2cc79286285f,5,item,FOLIAGEBSK,FOLIAGE BSK,1,FOLIAGE BSX,0
+2cc79286285f,6,item,CATFOOD,CAT FOOD,1,,0
+2cc79286285f,10,item,AZALEAPT,AZALEA PT,1,EA PT,0
+2cc79286285f,11,item,AZALEAPT,AZALEA PT,1,PT,0
+2cc79286285f,12,item,AZALEAPT,AZALEA PT,1,EAPT,0
+2cc79286285f,18,price,5.47,,0,,0
+2cc79286285f,19,price,5.67,,0,,0
+2cc79286285f,20,price,0.75,,0,C,0
+2cc79286285f,21,price,0.75,,0,,0
+2cc79286285f,22,price,0.75,.75,0,",",0
+2cc79286285f,28,item,BAKEWARE,BAKEWARE,1,,0
+2cc79286285f,29,item,WMFACUPRX,WM FAC UPR X,1,UPR X,0
+2cc79286285f,30,item,WMFACUPRX,WM FAC UPR X,1,UPR X,0
+2cc79286285f,31,item,GARDEN,GARDEH,0,GARSEH,0
+2cc79286285f,32,item,DISHGEL,DISH GEL,1,DISH 2,0
+2cc79286285f,33,item,DURASAUCER,DURA SAUCER,1,DURA SAUCER,1
+2cc79286285f,34,item,HOOVERBAGM,HOQVER BAG M,0,,0
+2cc79286285f,35,item,PLAHTSAUCER,PLAHT SAUCER,1,,0
+2cc79286285f,36,item,PLANTBAUCER,PLANT SAUCER,0,,0
+2cc79286285f,37,item,VIDEOTAPE,VIDEO TAPE,1,,0
+2cc79286285f,49,price,0.88,,0,,0
+2cc79286285f,50,price,0.68,0.68,1,.,0
+2cc79286285f,51,price,0.68,0.68,1,,0
+2cc79286285f,52,price,1.97,1.97,1,,0
+2cc79286285f,53,price,2.97,2.97,1,,0
+2cc79286285f,54,price,0.73,0.73,1,,0
+2cc79286285f,55,price,5.96,5.96,1,,0
+2cc79286285f,56,price,0.34,0.34,1,0.3,0
+2cc79286285f,57,price,0.34,0.34,1,,0
+2cc79286285f,58,price,5.97,55.97,0,,0
+2cc79286285f,69,item,REG2.86./,REG 2.86 /,1,,0
+2cc79286285f,70,item,CATLITTER,CAT LITTER,1,,0
+2cc79286285f,71,item,DRI-BDTTOMS,DRI-BOTTONS,0,TOMS,0
+2cc79286285f,72,item,DRI-BDTTOMS,DRI-BOTTONS,0,DRE-ROTTIONS,0
+2cc79286285f,73,item,SPINWHEEL,SPINWHEEL,1,SPTHMIETL,0
+2cc79286285f,79,price,1.40,1.40,1,,0
+2cc79286285f,80,price,1.97,1.97,1,,0
+2cc79286285f,81,price,8.97,8.97,1,,0
+2cc79286285f,82,price,8.97,8.97,1,,0
+2cc79286285f,83,price,0.75,0.75,1,,0
+2cc79286285f,94,total,58.44,58.44,1,,0
+2cc79286285f,96,total,58.44,,0,,0

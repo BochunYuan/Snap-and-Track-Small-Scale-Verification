@@ -1,0 +1,28 @@
+{
+  "commit": "b2a9aec3d0864a037e54c87fb5b749595dc08b4c",
+  "files": {
+    "data/classification_v12/README.md": "f25a1c5aa5f2f317baa336eddf0596299b192761",
+    "data/classification_v12/manifest.json": "73315968c50866477121e9d93b18ea0ce487f223",
+    "data/classification_v12/train.jsonl": "b89e5e6470d9976fc3a9e9f59ddb5697bf241418",
+    "data/classification_v12/validation.jsonl": "e88ac3844cfd6899067fcdc3ae11fd6f7dd15783",
+    "docs/label_scheme_v4.md": "cf9e354b1dcf0a73ba9bba49a3168cfbf75d7830",
+    "models/README.md": "e6f69f65c86ec63d391a40eb6aa4db76aa8ce293",
+    "requirements-ocr.txt": "57452fa4f6d6bd68fbe0d24011e8c3044aedeade",
+    "scripts/classification/build_receipt_style.py": "ffad9541f357391d679edaf62d8791bcd1364447",
+    "scripts/classification/build_store_input.py": "e0746ee21e767e3ef56240786634173b52a1b17b",
+    "scripts/classification/train_baselines.py": "2a1e99586724618ef44036aac6f23313ddfbe43d",
+    "scripts/classification/train_item_classifier.py": "2c3b9f34b493d6e6ba36f985a75acea14858d402",
+    "src/receipt_api.py": "286028544d70fc11df34217f07c11213fe5f185c",
+    "src/receipt_assembly.py": "1fc6e46e147345f9f06a884f18a8fb732463432d",
+    "src/receipt_classifier.py": "7d18901a91999da31f99215040f583bbc832f5e7",
+    "src/receipt_evidence.py": "b0029ffd0cedbfdefd450660c7a78421e54d927c",
+    "src/receipt_layoutlmv3.py": "cb62f5bf1497bdf815831a3a5a304b9c560d2320",
+    "src/receipt_ocr.py": "7f05abe8a0f43984743d06ebe1a3e64549eaf6dd",
+    "src/receipt_postprocess.py": "9de5c6391a96ac00f61897811f97213e431fed16",
+    "src/receipt_preprocessing.py": "926b08be9d8545f3edc61cd5ff63b94a0fa898c4",
+    "src/receipt_rows.py": "5b86b5449b1923fc24da227bf0bbb1c4aa93c0ee",
+    "src/receipt_service.py": "cc40dd0b4f896485bb89b47be5142c2bd19d71a4",
+    "tests/test_receipt_evidence.py": "0e2d221a34ccb418232a0f0cef747dbe107021da",
+    "tests/test_receipt_ocr.py": "a6eee1632d52294f3f9072ca1c6b29a743eeb7d8"
+  }
+}

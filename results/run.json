@@ -1,0 +1,68 @@
+{
+  "started_utc": "2026-12-13T03:06:05.257986+00:00",
+  "mode": "full",
+  "git_commit": "b2a9aec3d0864a037e54c87fb5b749595dc08b4c",
+  "python": "3.9.6",
+  "system": "Darwin",
+  "arch": "arm64",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "21.0.0",
+    "Pillow": "10.4.0",
+    "torch": "2.8.0",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.1.2",
+    "matplotlib": "3.9.4",
+    "datasets": "4.5.0",
+    "paddlepaddle": "3.3.1",
+    "paddlex": "3.7.2",
+    "paddleocr": "3.7.0"
+  },
+  "script_hashes": {
+    "category_check.py": "b347215a552e7d0e4d0cd001667133c69baf680dc1085712c358f3160cc95075",
+    "common.py": "fd250eda6e7e2838f4716a3a3c86b0dc79a4370037c2ec007f7bdd23494500d4",
+    "distilbert_check.py": "43e818c677055f984c1e8f2fd8577fc9fa6cf5348ecb874260fbff5b47eb98d7",
+    "layout_check.py": "55bdda57a8da262dd243182b4175d642f3b68816635bfd13f9b74fc07e86d28e",
+    "layoutlm_check.py": "b506e6c44bda5b6020d16cafe3e81dc2e846be89eea30e827837710b0fede968",
+    "ocr_check.py": "353e93a6439d77fc1d6ff1c4a7ff9a2ba1515c183a91b49648d688ea7cb3283f",
+    "pairing_check.py": "2b47a6dd8df8d6660f859a5ccff5dda6a5f55639dd74f84a8b50f53a4e5af080",
+    "run.py": "1affb0f6edb56f617821f50071479060ec74021040a5ab2f35b544d3d509f41e"
+  },
+  "lock_hashes": {
+    "distilbert.lock.json": "240f91f6852cc41d79f44ec7d428cea098c6bc295dec2f2f401ba93d9f5033dc",
+    "layoutlmv3.lock.json": "1088a266e7b64eca334db7aaef2c58ce6f36a78267c108c44e4aad99b64ce1aa",
+    "paddle.lock.json": "b9f524679b3008d9adc157646051643baddf2f5c5fdb66fb537a0c9e20fb05de",
+    "upstream.lock.json": "f57bb818730573e3a2cfcf1d272442675990844057c5f206562127101510a6ac"
+  },
+  "wild_train_txt": "46e532c448e74b9f3d381137b4e40c260b72ab846324ed37700b63eaab965908",
+  "wild_classes": "655f34c22c84f747a5dc9af0347c41dada58315ff284e0b92099b94264060f80",
+  "v12_sha256": {
+    "train": "169b62fa8be447e28c1c44ed8552ef9a50f9d806d6a8cfab60eedf74d8e9eab7",
+    "validation": "bc1748f4665c7d6a5884d2653bc253c4121428bbf64b79ec262a56964f6ad66b"
+  },
+  "eligible_rows": {
+    "train": 48950,
+    "validation": 963
+  },
+  "bootstrap_draws": 2000,
+  "elapsed_seconds": 212.62,
+  "artifacts": {
+    "classification_draws.csv": "8ee0762ecf90cba9f6b877068f22c1a6f49e38aa493e78dff84deeed97ef6ba8",
+    "classification_predictions.csv": "1c3e3408fee95c0e454c70a99fe75d568e20d7b97ac482b8074e86b74b518247",
+    "classification_scores.csv": "b1e825dabb160cd6c5e8cb682a7b86d81db48026f08727dad9728de4b6c73e34",
+    "distilbert_predictions.csv": "9a35cb711647a87fd390465efddb9135d6bcb72338ea462a284e972fb7d986d8",
+    "distilbert_thresholds.csv": "2588216ca0a547c0af135a397c70651d3cfec396d055f21bc096e466fe18c808",
+    "field_predictions.csv": "09fab19d5a98b7ec256e2aac3f3da64f84924f78f7dd1ecd8cea607ae76b2d1e",
+    "layoutlmv3_predictions.csv": "989f0ecdfcf4364fcf982f65c2f77b2b234fa4d0acbcb186e9c9a0a8114bc4f6",
+    "layoutlmv3_training.csv": "953a5f1f0d45f52e4f406e2aae6411d4dd2f96fd202d0013590eb1d1965ef245",
+    "ocr_pages.csv": "4f6a32f54a7f22bcd1faa7fc862e703038ba9fe076fa449ed59baed6f214647e",
+    "ocr_regions.csv": "68373a9c238c5120af65c36d9e64b9696107da95ee2f87a646c428f02e211c6c",
+    "ocr_to_category.csv": "59ea6cb6cb728270cb04455a9ca8fd461a0901884ecaf6006646828bd6674dd7",
+    "price_links.csv": "c4a12cbfe2dd559e638bb54bd83b7db2f8989b0bb6128ebb9c86769c497e67b8",
+    "review_thresholds.csv": "16c124bcc25f25ff4cb7ce0be6c6078e3bd1958b7878c7dccc10c21d185f0c5f",
+    "summary.json": "59a76ec99cac30a10c70c6f88012003daaa1650ce66821c2858959e3c390a622",
+    "wildreceipt_sample.csv": "4ebb80e34473207453b007c1a3d517c63bbfdff8fea47ab1211e50e02ff1ecd3"
+  }
+}
